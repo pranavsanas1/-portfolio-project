@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pranav Sanas — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="hero">
+  <div class="window">
+    <div class="window-bar">
+      <span class="dot dot-red"></span>
+      <span class="dot dot-yellow"></span>
+      <span class="dot dot-green"></span>
+      <span class="window-title">visitor@portfolio: ~</span>
+    </div>
+    <div class="window-body">
+      <p class="line"><span class="prompt">$</span> whoami</p>
+      <h1 class="typed-name" id="typed-name"></h1>
+      <p class="line output" id="typed-role"></p>
+      <p class="line"><span class="prompt">$</span> cat about.txt</p>
+      <p class="line output about-text">
+        I'm a computer science student learning full-stack web development through hands-on projects. I'm currently comfortable with JavaScript, Node.js, and MongoDB, and I'm building this portfolio as part of my internship at Thiranex.
+      </p>
+      <p class="line"><span class="prompt">$</span> <span class="cursor">▌</span></p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="skills" class="section">
+    <div class="section-label">
+      <span class="tag">01</span>
+      <h2>ls skills/</h2>
+    </div>
+    <ul class="skills-grid" id="skills-list">
+      <!-- Edit this list with your real skills -->
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Node.js</li>
+      <li>Express</li>
+      <li>MongoDB</li>
+      <li>Git</li>
+      
+    </ul>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="section-label">
+      <span class="tag">02</span>
+      <h2>cd projects/</h2>
+    </div>
+    <div class="projects-grid" id="projects-list">
+      <p class="loading-msg">Loading projects…</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="section-label">
+      <span class="tag">03</span>
+      <h2>./contact --send</h2>
+    </div>
+    <form id="contact-form" class="contact-form">
+      <label for="name">name</label>
+      <input type="text" id="name" name="name" required placeholder="Jane Doe" />
+
+      <label for="email">email</label>
+      <input type="email" id="email" name="email" required placeholder="jane@example.com" />
+
+      <label for="message">message</label>
+      <textarea id="message" name="message" rows="4" required placeholder="Say hello, or ask about a project…"></textarea>
+
+      <button type="submit" id="submit-btn">
+        <span class="prompt">$</span> send_message
+      </button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>// built with Node.js, Express &amp; MongoDB — <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
